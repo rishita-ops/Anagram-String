@@ -1,8 +1,3 @@
-/*
-Anagram
-Given two strings, determine if they are anagrams of each other. An anagram is a word, phrase, or name formed by 
-rearranging the letters of another, such as "cinema", formed from "iceman".
-*/
 #include <bits/stdc++.h>
 using namespace std;
 int main()
